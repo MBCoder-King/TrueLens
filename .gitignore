@@ -1,0 +1,37 @@
+# Python virtual environments and caches
+backend/venv/
+backend/.venv/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# Databases and temporary uploads
+backend/forensics.db
+backend/temp_uploads/
+backend/test_output.txt
+
+# Node / Frontend dependencies and builds
+**/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/tsconfig.tsbuildinfo
+
+# Environment variables (sensitive data)
+**/.env
+**/.env.local
+**/.env.development.local
+**/.env.test.local
+**/.env.production.local
+**/.env.*
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+*.suo
+*.ntvsca
+*.njsproj
+*.sln
+*.sw?

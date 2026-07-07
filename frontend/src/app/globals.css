@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #050505; /* Deep Obsidian */
+  --color-foreground: #ededed;
+  
+  /* Primary Theme Colors */
+  --color-electric-purple: #8A2BE2;
+  --color-cyber-blue: #00D1FF;
+  --color-vivid-magenta: #FF00FF;
+
+  /* Semantic Colors */
+  --color-crimson-red: #DC143C;
+  --color-amber: #FFBF00;
+  --color-emerald-green: #50C878;
+
+  --font-sans: var(--font-inter), var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(15, 15, 15, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Neon glow utilities */
+.glow-text-purple {
+  text-shadow: 0 0 10px rgba(138, 43, 226, 0.7);
+}
+
+.glow-box-purple {
+  box-shadow: 0 0 15px rgba(138, 43, 226, 0.4);
+}
+
+.glow-box-blue {
+  box-shadow: 0 0 15px rgba(0, 209, 255, 0.4);
+}
